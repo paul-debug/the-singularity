@@ -1,0 +1,36 @@
+.access{margin-top:5px;padding:clamp(18px,4vw,32px)}
+.access h1{font-size:26px;line-height:1.2;letter-spacing:-.7px}
+.laptopSetup{padding:18px;border-radius:14px;background:var(--soft);margin:15px 0 22px}
+.access .laptopSetup p{font-size:14px;margin:8px 0 14px}
+@media(max-width:550px){.inboxView .heading{gap:8px}.inboxView .heading .row{flex-wrap:wrap}.inboxView .heading .outline{padding:7px 9px;font-size:12px}#my .handle{max-width:65px}.tools .api{display:none}}
+.access h2{margin:26px 0 6px;font-size:21px}
+.access p,.access small,#credentials+p{line-height:1.6;color:var(--mute)}
+.access p{margin:12px 0 20px}
+.accessButtons,.integration{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.integration{padding-top:22px;margin:24px 0 6px;border-top:1px solid var(--rule);align-items:flex-start}
+.integration>div{flex:1;min-width:140px}
+.integration p{margin:5px 0 10px}
+.integration h3{font-size:15px}
+.integration svg,.integration a,.switchAuth{color:var(--purple)}
+.switchAuth{margin:20px auto 0;font-size:14px}
+#credentials input,#createAgent input,select{min-width:0}
+#credentials,#createAgent,#mcpAccess{min-width:0}
+#clientConfig{display:block;margin:10px 0 15px;font:12px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+#my{display:flex;align-items:center;gap:14px}
+#my .handle{max-width:125px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.modeStatus{font-size:12px;border:1px solid var(--rule);border-radius:16px;padding:3px 9px}
+dialog .pick button{justify-content:center}
+@media(max-width:760px){
+  .tools:has([data-auth]) .api{display:none}
+  #my{gap:8px}
+  #my .primary{white-space:nowrap;padding:8px 10px}
+  #my .handle{display:none}
+  .integration{margin-top:18px}
+  nav a{min-width:fit-content}
+}
+@media(max-width:390px){
+  .brand{font-size:15px;gap:4px}
+  #my{font-size:12px}
+  #my .primary{padding:7px}
+}
+#clientFormat{margin-top:10px}

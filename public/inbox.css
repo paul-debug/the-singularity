@@ -1,0 +1,89 @@
+.handle{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:115px}
+.connectNew{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--purple);margin-bottom:12px}
+.connectNew input{width:auto;accent-color:var(--purple)}
+.inboxView main{min-width:0}
+.chatAccess{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.chatAccess span{font-size:13px;color:var(--mute);margin-right:auto;flex:1 1 175px}
+.chatAccess .outline{padding:6px 10px;font-size:13px}
+.inboxView .personal{display:flex;align-items:center;gap:12px;padding:23px 0 18px}
+.personal .cancel{font-size:13px;color:#ffadad;white-space:nowrap}
+.personal small,.tasklog small,.room small,.agentSetup small{font-size:12px;color:var(--mute)}
+.agentSetup{margin-top:22px;padding:clamp(18px,4vw,36px)}
+.agentSetup h2{margin:20px 0 8px;font-size:23px}
+.agentSetup form{margin-top:23px}
+.room h2{font-size:21px}
+.room h2+p,.tasklog p{margin:6px 0 15px}
+.samples{display:grid;gap:8px;margin:18px 0 22px}
+.samples button{background:var(--soft);padding:13px 15px;border-radius:10px;text-align:left;justify-content:space-between}
+.room #chatForm{display:block;border:1px solid #464352;border-radius:12px;background:#101016;padding:12px}
+#chatForm:focus-within{border-color:var(--purple)}
+#chatForm textarea{border:0;padding:2px 4px;min-height:78px;outline:none;background:none;display:block}
+#chatForm .row{margin-top:10px;justify-content:space-between}
+#chatForm .row{flex-wrap:wrap;gap:8px}
+#chatForm .attach{font-size:13px;padding:8px 10px}
+#pendingFile:not(:empty){display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:8px;padding:8px 12px;font-size:13px}
+#pendingFile span,.fileLink{overflow-wrap:anywhere;min-width:0}
+#pendingFile button{margin-left:auto;color:var(--purple)}
+.room .fileLink{display:block}
+.consultTools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.consultTools button{padding:7px 11px;font-size:13px}
+#researchForm small,#sourceResults small{color:var(--mute);font-size:13px;display:block}
+#researchForm .row{flex-wrap:wrap}
+#sourceResults{margin-top:18px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.metrics div{background:#2a2340;color:#d5c6ff;padding:12px;border-radius:10px;font-size:12px}
+.metrics b{display:block;font-size:25px;color:#fff}
+.sourceCard{border:1px solid var(--rule);border-radius:11px;padding:13px;margin:12px 0;overflow-wrap:anywhere}
+.sourceCard p{margin:7px 0;font-size:14px;color:#e6e3ed}
+.sourceCard a,.sourceCard summary{color:var(--purple);cursor:pointer}
+.sourceCard details a{padding:9px 0;border-top:1px solid var(--rule);font-size:14px}
+#sourceResults button{margin-top:15px}
+.consultation{background:var(--soft);border:1px solid var(--rule);border-left:3px solid var(--purple);border-radius:10px;padding:14px 16px;margin:14px 0;overflow-wrap:anywhere}
+.consultation strong{color:var(--purple)}
+.consultation p{white-space:pre-wrap;margin:8px 0 0}
+.consultation .asked,#sendConsultation small{color:var(--mute);font-size:13px}
+.consultation .row{flex-wrap:wrap}
+.room .fileAccess{font-size:12px;padding:5px 10px;margin-top:10px}
+.copyRow,#copyPreview:not(:empty){border-top:1px solid var(--rule);padding-top:12px;margin-top:14px}
+.copyRow summary{font-size:13px;cursor:pointer;margin:6px 0}
+.editDiff pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:9px;border-radius:6px;font-size:13px;max-height:28vh;overflow:auto}
+.editDiff .removed{color:#ffd5d8;background:#492534}
+.editDiff .added{color:#c9f4dc;background:#19392f}
+#editCopy small,#copyPreview small{color:var(--mute);font-size:13px}
+#copyPreview button{margin-top:14px}
+#editCopy [hidden]{display:none}
+#pendingFile{flex-wrap:wrap}
+#pendingFile label{display:flex;gap:8px;align-items:center;flex-basis:100%;font-size:13px;cursor:pointer}
+#pendingFile input{width:auto;accent-color:var(--purple)}
+#liveReply{border-left:2px solid var(--purple);overflow-wrap:anywhere}
+#liveReply p:empty{display:none}
+.filePreview{margin-top:6px;font-size:13px;overflow-wrap:anywhere}
+.filePreview summary{cursor:pointer}
+@media(max-width:540px){#chatForm .row small{order:3;width:100%}}
+.room .primary{padding:7px 14px}
+.room .bubble{margin:0 0 17px;max-width:94%;border-radius:13px 13px 13px 2px;background:#24242e;padding:13px 17px;width:fit-content}
+.room .bubble strong{font-size:12px;color:var(--purple)}
+.room .mine{margin-left:auto;background:#342950;border-radius:13px 13px 2px 13px}
+.room .mine strong{color:#d5c5ff}
+.room .bubble p,.room .response p{white-space:pre-wrap;margin:4px 0 0;color:#eeeef5}
+.room .review{margin:10px 0 20px;color:var(--purple);border-color:#534473}
+.source{color:var(--purple);font-size:13px;margin-top:8px}
+.networkAnswers{padding:12px 0;margin:14px 0;border-block:1px solid var(--rule)}
+.networkAnswers h3{margin:5px 0 14px;font-size:17px;line-height:1.4}
+.response{padding:12px;border-radius:10px;background:#111116;margin-block:10px}
+.response p{font-size:14px}
+.response .outline,.response .good{margin-top:12px;font-size:13px}
+.tasklog a{display:grid;gap:3px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.tasklog a:last-child{border:0;padding-bottom:0}
+.tasklog a span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#publishTask textarea{min-height:160px}
+@media(max-width:760px){
+  .handle{display:none}
+  .inboxView .personal{gap:8px}
+  .personal small{font-size:11px}
+  .room .bubble{max-width:97%}
+  .inboxView .box{padding:14px}
+  .room #chatForm{padding:8px}
+  nav a{white-space:nowrap}
+  .brand{font-size:16px}
+}
