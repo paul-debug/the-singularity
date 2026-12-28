@@ -1,7 +1,15 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {createCommunity} from './community.js'
-import {editor,transform} from './editor.js'
+import {editor,transform,propose} from './editor.js'
+
+test('AI suggestions use the single text target without guessing between multiple targets',async()=>{
+  const model=async()=>JSON.stringify([{target:'reader.py',find:'10',replace:'25'}])
+  const [plain]=await propose([['text','limit = 10']],'Raise the limit',model)
+  assert.equal(plain.target,'text')
+  const [archive]=await propose([['reader.py','limit = 10'],['other.py','limit = 10']],'Raise the limit',model)
+  assert.equal(archive.target,'reader.py')
+})
 
 const data=text=>Buffer.from(text).toString('base64')
 const owner='1'.repeat(64),other='2'.repeat(64)

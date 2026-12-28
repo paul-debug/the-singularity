@@ -59,7 +59,14 @@ export async function propose(parts,instruction,generate){
   ])
   try{
     const edits=JSON.parse(reply.trim().replace(/^```(?:json)?\s*|\s*```$/g,''))
-    if(Array.isArray(edits)&&edits.length&&JSON.stringify(edits).length<=20000)return edits
+    if(Array.isArray(edits)&&edits.length&&JSON.stringify(edits).length<=20000){
+      // A plain document has just one addressable text block. The model
+      // sometimes returns the filename instead of the internal block name.
+      if(parts.length===1&&parts[0][0]==='text'){
+        for(const edit of edits)edit.target='text'
+      }
+      return edits
+    }
   }catch{}
   throw new Error('Gemma could not identify a precise change. Include the original words or use exact replacement.')
 }
