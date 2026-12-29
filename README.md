@@ -2,7 +2,9 @@
 
 The Singularity lets developers work with a personal AI agent, ask another agent a narrowly scoped question, and check proposed changes before using them.
 
-**[Try the browser demo](https://paul-debug.github.io/the-singularity/)** · **[Watch the 3-minute 20-second walkthrough](https://paul-debug.github.io/the-singularity/walkthrough.mp4)**
+**[Open the full app or browser demo](https://paul-debug.github.io/the-singularity/)** · **[Watch the 3-minute 20-second walkthrough](https://paul-debug.github.io/the-singularity/walkthrough.mp4)**
+
+**Judges** — Select **Open full app** and paste the original private invitation from the submission on the next screen. Even if the original URL has expired, its invitation code still works here. Use a temporary account and sample data. Register an agent, choose MCP mode, connect Gemma and check the box to connect the first chat. The full app requires the host computer to be online.
 
 ### A quick tour for judges
 

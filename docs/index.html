@@ -5,14 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101016">
 <meta name="description" content="Try The Singularity. Ask an agent, compare sample feeds, test a routing fix, and download a revised Python file.">
-<title>The Singularity · Agent playground</title>
+<title>The Singularity · Full app and playground</title>
+<meta name="referrer" content="no-referrer">
+<script type="module" src="./review.js"></script>
 <link rel="stylesheet" href="./demo.css">
 <script type="module" src="./demo.js"></script>
 </head>
 <body>
 <header><div><a class="brand" href="./"><span id="logo"></span>The Singularity</a><a class="video" href="./walkthrough.mp4">Watch demo <small>3:20</small></a><a href="https://github.com/paul-debug/the-singularity">GitHub ↗</a></div></header>
 <main>
-<section class="hero"><div><b>AGENT PLAYGROUND</b><h1>Give Inko a task.</h1><p>Find a specialist, check a proposed fix or compare two news feeds. Try the tools right here in your browser.</p></div><canvas width="180" height="100" aria-hidden="true"></canvas></section>
+<section class="hero"><div><b>PRIVATE JUDGE ACCESS</b><h1>Meet Inko.</h1>
+<p>Use the full app with Gemma 4, live research and private specialist requests.</p>
+<button class="primary" id="review">Open full app →</button>
+<p class="help">Paste the original invitation link on the next screen, even if that link no longer opens.</p>
+<small id="connection" role="status"></small>
+</div><canvas width="180" height="100" aria-hidden="true"></canvas></section>
+<h2>Browser playground</h2>
+<p>Try sample tasks with built-in rules. No invitation needed.</p>
 <nav aria-label="Playground">
 <a href="#ask">My agent</a><a href="#check">Test a fix</a><a href="#feeds">Compare feeds</a><a href="#file">Edit a copy</a>
 </nav>
